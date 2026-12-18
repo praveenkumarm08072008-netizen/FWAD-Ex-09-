@@ -62,9 +62,9 @@ Select the specific frame while generating code using the Anima plugin.
             <h2>Tech Summit 2026</h2>
             <h3>Innovate • Connect • Grow</h3>
 
-            <p>📅 December 20, 2026</p>
-            <p>⏰ 9:00 AM - 5:00 PM</p>
-            <p>📍 Saveetha Engineering College, Chennai</p>
+            <p> December 20, 2026</p>
+            <p> 9:00 AM - 5:00 PM</p>
+            <p>Saveetha Engineering College, Chennai</p>
 
             <a href="#register" class="btn">Register Now</a>
         </div>
@@ -80,9 +80,9 @@ Select the specific frame while generating code using the Anima plugin.
         </p>
 
         <div class="features">
-            <div>🎤 Expert Speakers</div>
-            <div>💻 Workshops</div>
-            <div>👥 Networking</div>
+            <div> Expert Speakers</div>
+            <div> Workshops</div>
+            <div>Networking</div>
         </div>
     </section>
 
